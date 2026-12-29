@@ -6,7 +6,7 @@ readme = "README.md"
 requires-python = ">=3.14"
 license = "GPL-3.0-or-later"
 dependencies = [
-    "brotli>=1.2.0",
+    "brotli>=1.2.1",
     "django>=6.1.2",
     "django-environ>=0.14.0",
     "django-ninja>=1.7.1",
