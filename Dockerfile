@@ -16,7 +16,7 @@
 # `@import "tailwindcss"` in the source, and fails with MissingFileError (a
 # documented WhiteNoise+Tailwind pitfall, not our own invention — the same
 # thing the django-tailwind-cli docs recommend around).
-FROM node:24-slim AS jsbuild
+FROM node:26-slim AS jsbuild
 WORKDIR /app
 COPY package.json package-lock.json ./
 RUN npm ci
