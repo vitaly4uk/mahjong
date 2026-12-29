@@ -9,7 +9,7 @@
   },
   "dependencies": {
     "@dicebear/core": "^10.7.0",
-    "@dicebear/styles": "^10.6.0"
+    "@dicebear/styles": "^11.2.1"
   },
   "overrides": {
     "@parcel/watcher": "^2.6.0"
